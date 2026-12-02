@@ -223,7 +223,7 @@ def chrome():
     footer = idx[idx.index('</main>'):]
     body_start = body_start.replace('href="#top" class="logo"', 'href="index.html" class="logo"')
     footer = footer.replace('href="#top" class="logo"', 'href="index.html" class="logo"')
-    for a in ['#offer', '#options', '#buy', '#faq', '#how']:
+    for a in ['#offer', '#options', '#buy', '#residential', '#faq', '#how']:
         body_start = body_start.replace(f'href="{a}"', f'href="index.html{a}"')
         footer = footer.replace(f'href="{a}"', f'href="index.html{a}"')
     # no Spanish guide yet: the language link goes to the Spanish home page

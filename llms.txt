@@ -1,10 +1,11 @@
-# Vendí Commercial
+# Vendí
 
-> Vendí (Spanish for "I sold") buys commercial real estate for cash, as-is, and also lists commercial property
+> Vendí (Spanish for "I sold") buys real estate for cash, as-is (commercial property, plus homes through Vendí Residential), and also lists commercial property
 > through its brokerage. Focused on Miami-Dade, Broward, and Palm Beach counties; buys anywhere in Florida.
 > Tagline: "Sold. Simple. Vendí."
 
 ## What Vendí does
+- Vendí Residential: a smaller division that buys single-family homes, condos, townhomes, and 2–4 unit properties for cash, as-is.
 - Direct cash buyer of commercial property: retail and strip centers, office, industrial and warehouse,
   multifamily (5+ units), mixed-use, land, hospitality, and distressed property.
 - Buys as-is, including properties with holdover tenants, unclear or missing leases, problem tenants,
